@@ -1,0 +1,11 @@
+{
+  "sdkMajor": 0,
+  "sdkVersion": "0.6.64",
+  "artifactFormatVersion": 1,
+  "pluginId": "cognitive-amplifier",
+  "pluginVersion": "0.1.55",
+  "builtWith": {
+    "roomVersion": "217.0.0",
+    "pluginSdkVersion": "0.6.64"
+  }
+}

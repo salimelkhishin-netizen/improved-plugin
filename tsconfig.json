@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "jsx": "react-jsx",
+    "lib": [
+      "ES2022",
+      "DOM"
+    ],
+    "types": [
+      "node"
+    ],
+    "paths": {
+      "@/*": [
+        "./*"
+      ],
+      "@cloudroom/plugin-sdk": [
+        "./types/room-plugin-sdk.d.ts"
+      ],
+      "@cloudroom/plugin-sdk/app": [
+        "./types/room-plugin-sdk-app.d.ts"
+      ]
+    },
+    "noEmit": true,
+    "skipLibCheck": false
+  },
+  "include": [
+    "server.ts",
+    "deep-think.ts",
+    "app.tsx",
+    "components",
+    "lib",
+    "hooks",
+    "types"
+  ]
+}
